@@ -6,9 +6,8 @@ An ESP32 project that plays a looping 294-frame monochrome animation on a 128×6
 
 ## Demo
 
-YouTube demonstration: **Coming soon**
+YouTube demonstration: https://youtube.com/shorts/gJi_egue_D0?si=JCukCvb8ZUa_8-fc
 
-The deployed-project video will be added here later.
 
 ## Hardware
 
